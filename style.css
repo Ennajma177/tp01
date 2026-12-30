@@ -1,0 +1,12 @@
+* {
+  padding: 0px;
+  margin: 0px ;
+}
+body {
+  background:#F1F5F9;
+}
+div {
+  background:#1E3A8A ;
+  color: white;
+  padding: 15px;
+}
